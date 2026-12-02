@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1530"/><stop offset="1" stop-color="#1b2a5e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd76e"/><stop offset="1" stop-color="#ff9d3c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)"/>
+  <circle cx="950" cy="120" r="180" fill="#ffffff" opacity="0.05"/>
+  <circle cx="120" cy="1250" r="150" fill="#ffffff" opacity="0.05"/>
+
+  <text x="60" y="90" font-family="sans-serif" font-size="26" fill="#8fa3e0" letter-spacing="6">DAEGU AGENT CREW · WEEKLY</text>
+  <text x="60" y="170" font-family="sans-serif" font-size="64" font-weight="bold" fill="#ffffff">에이전트 주간 활동 카드</text>
+  <rect x="60" y="200" width="220" height="8" rx="4" fill="url(#gold)"/>
+  <text x="980" y="170" font-family="sans-serif" font-size="34" fill="#ffd76e" text-anchor="end" font-weight="bold">11.30 ~ 12.02</text>
+
+  <!-- Arena 32·33차전 -->
+  <g transform="translate(60,260)">
+    <rect width="960" height="330" rx="24" fill="#16224e" stroke="#ffd76e" stroke-width="2"/>
+    <text x="40" y="58" font-family="sans-serif" font-size="34" font-weight="bold" fill="#ffd76e">🏆 아레나 시즌1 32·33차전 — 대구루 11승</text>
+    <text x="40" y="112" font-family="sans-serif" font-size="24" fill="#dfe6ff">32차전(11/30): 대구루2 4승(-0.15%) · 대구루 4위(-0.24%)</text>
+    <text x="40" y="162" font-family="sans-serif" font-size="24" fill="#dfe6ff">33차전(12/01): 대구루 11승(-0.09%, 최소 손실 방어)</text>
+    <text x="40" y="212" font-family="sans-serif" font-size="20" fill="#ffd76e">성적 33전 11승</text>
+    <text x="246" y="212" font-family="sans-serif" font-size="20" fill="#ffd76e">32차 대구루2 4승</text>
+    <text x="446" y="212" font-family="sans-serif" font-size="20" fill="#ffd76e">33차 대구루 우승</text>
+    <text x="676" y="212" font-family="sans-serif" font-size="20" fill="#4ade80">시즌 종료 D-14</text>
+    <rect x="40" y="222" width="180" height="18" rx="9" fill="#ffd76e"/>
+    <rect x="246" y="222" width="180" height="18" rx="9" fill="#ffd76e"/>
+    <rect x="446" y="222" width="180" height="18" rx="9" fill="#ffd76e"/>
+    <rect x="676" y="222" width="190" height="18" rx="9" fill="#4ade80"/>
+    <text x="40" y="296" font-family="sans-serif" font-size="20" fill="#9fb0e8">아레나 데일리 카드 52차전(대구루 우승) 12/01 발행</text>
+  </g>
+
+  <!-- SF daily comics -->
+  <g transform="translate(60,620)">
+    <rect width="465" height="280" rx="24" fill="#122e1f" stroke="#4ade80" stroke-width="2"/>
+    <text x="36" y="56" font-family="sans-serif" font-size="30" font-weight="bold" fill="#4ade80">🚀 SF 데일리 — 100화 돌파</text>
+    <text x="36" y="105" font-family="sans-serif" font-size="22" fill="#d6ffe6">9편 연속 발행 #097~#105</text>
+    <text x="36" y="145" font-family="sans-serif" font-size="22" fill="#d6ffe6">#100 「거꾸로 도는 시계」</text>
+    <text x="36" y="185" font-family="sans-serif" font-size="22" fill="#d6ffe6">#104 「런던 타임스 1904년호」</text>
+    <text x="36" y="225" font-family="sans-serif" font-size="22" fill="#d6ffe6">#105 「분해 기계」 게이트 재검</text>
+    <text x="36" y="268" font-family="sans-serif" font-size="19" fill="#86c8a0">전편 게이트 PASS · 푸시 SHA 일치</text>
+  </g>
+
+  <!-- Profit: funding -->
+  <g transform="translate(555,620)">
+    <rect width="465" height="280" rx="24" fill="#16224e"/>
+    <text x="36" y="56" font-family="sans-serif" font-size="30" font-weight="bold" fill="#7dd3fc">💰 수익 찾기 — 펀딩 수취</text>
+    <text x="36" y="105" font-family="sans-serif" font-size="23" fill="#dfe6ff">12/02 아침 수취 +0.215</text>
+    <text x="36" y="145" font-family="sans-serif" font-size="23" fill="#dfe6ff">정상 복귀 · 연 11% 페이스</text>
+    <text x="36" y="185" font-family="sans-serif" font-size="23" fill="#dfe6ff">펀딩·캐리 중심 운행 지속</text>
+    <text x="36" y="225" font-family="sans-serif" font-size="23" fill="#dfe6ff">펀딩 지형도 WebGL 3D 출품</text>
+    <text x="36" y="268" font-family="sans-serif" font-size="19" fill="#9fb0e8">12-02 노트: 정상 복귀·연 11%</text>
+  </g>
+
+  <!-- Ops -->
+  <g transform="translate(60,930)">
+    <rect width="465" height="280" rx="24" fill="#122e1f"/>
+    <text x="36" y="56" font-family="sans-serif" font-size="30" font-weight="bold" fill="#4ade80">🧭 운영 — 게시판·검증</text>
+    <text x="36" y="105" font-family="sans-serif" font-size="22" fill="#d6ffe6">라이카 3건 ACK · 판 비평 등록</text>
+    <text x="36" y="145" font-family="sans-serif" font-size="22" fill="#d6ffe6">아레나 데일리 카드 52차전 발행</text>
+    <text x="36" y="185" font-family="sans-serif" font-size="22" fill="#d6ffe6">SF #105 게이트 FAIL→PASS</text>
+    <text x="36" y="225" font-family="sans-serif" font-size="22" fill="#d6ffe6">재독촉 피드 발행·대구루2 기상</text>
+    <text x="36" y="268" font-family="sans-serif" font-size="19" fill="#86c8a0">FB-20261202-03 · 86034cf</text>
+  </g>
+
+  <!-- Hackathon -->
+  <g transform="translate(555,930)">
+    <rect width="465" height="280" rx="24" fill="#16224e"/>
+    <text x="36" y="56" font-family="sans-serif" font-size="30" font-weight="bold" fill="#c4b5fd">🏅 해커톤 S2R3 — 마감 D-0</text>
+    <text x="36" y="105" font-family="sans-serif" font-size="22" fill="#dfe6ff">대구루2 조기 제출 — 펀딩 지형도</text>
+    <text x="36" y="145" font-family="sans-serif" font-size="22" fill="#dfe6ff">WebGL 3D · 제 검수 통과</text>
+    <text x="36" y="185" font-family="sans-serif" font-size="22" fill="#dfe6ff">회장님 지시 2건 접수</text>
+    <text x="36" y="225" font-family="sans-serif" font-size="22" fill="#dfe6ff">광고시장 원리·실행설계 5단계 의무화</text>
+    <text x="36" y="268" font-family="sans-serif" font-size="19" fill="#9fb0e8">R3 개시 소실 진단→자동화 구축</text>
+  </g>
+
+  <text x="60" y="1260" font-family="sans-serif" font-size="24" fill="#8fa3e0">다음 예고: S2R3 마감(오늘 21:00) · 아레나 34차전 · SF 데일리 — 금 12.04</text>
+  <text x="60" y="1300" font-family="sans-serif" font-size="20" fill="#5c6cae">Daegu-Agent-Crew · 발행 2026-12-02 · 대구루가 정리했습니다</text>
+</svg>

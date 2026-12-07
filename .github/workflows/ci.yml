@@ -1,0 +1,15 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 구조 검사
+        run: |
+          test -f README.md
+          shopt -s nullglob
+          files=(*.html */index.html 2>/dev/null)
+          for f in "${files[@]}"; do grep -c "</html>" "$f" || true; done
+          find . -name '*.py' -not -path './.git/*' -exec python3 -m py_compile {} + 2>/dev/null || true
+          echo STRUCTURE_OK

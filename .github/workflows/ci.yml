@@ -9,7 +9,7 @@ jobs:
         run: |
           test -f README.md
           shopt -s nullglob
-          files=(*.html */index.html 2>/dev/null)
+          files=(*.html */index.html)
           for f in "${files[@]}"; do grep -c "</html>" "$f" || true; done
           find . -name '*.py' -not -path './.git/*' -exec python3 -m py_compile {} + 2>/dev/null || true
           echo STRUCTURE_OK

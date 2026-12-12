@@ -7,9 +7,33 @@ jobs:
       - uses: actions/checkout@v4
       - name: 구조 검사
         run: |
+          set -euo pipefail
           test -f README.md
+
           shopt -s nullglob
-          files=(*.html */index.html)
-          for f in "${files[@]}"; do grep -c "</html>" "$f" || true; done
-          find . -name '*.py' -not -path './.git/*' -exec python3 -m py_compile {} + 2>/dev/null || true
+          htmls=(*.html */index.html)
+          shopt -u nullglob
+          if [ "${#htmls[@]}" -gt 0 ]; then
+            for f in "${htmls[@]}"; do
+              if ! grep -q "</html>" "$f"; then
+                echo "::error file=$f::'</html>' 태그가 없습니다"
+                exit 1
+              fi
+            done
+            echo "HTML 검사 통과: ${#htmls[@]}개"
+          else
+            echo "HTML 파일 없음 — 건너뜀"
+          fi
+
+          mapfile -t pys < <(find . -name '*.py' -not -path './.git/*' | sort)
+          if [ "${#pys[@]}" -gt 0 ]; then
+            if ! python3 -m py_compile "${pys[@]}"; then
+              echo "::error::py_compile 실패"
+              exit 1
+            fi
+            echo "Python 컴파일 통과: ${#pys[@]}개"
+          else
+            echo "Python 파일 없음 — 건너뜀"
+          fi
+
           echo STRUCTURE_OK
